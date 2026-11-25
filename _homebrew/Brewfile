@@ -23,6 +23,7 @@ brew "git"
 brew "git-absorb"
 brew "git-delta"
 brew "git-lfs"
+brew "glow" # Markdown renderer
 brew "gnu-typist"
 brew "graphviz"
 brew "hammerspoon"

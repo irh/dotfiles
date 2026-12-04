@@ -1,0 +1,7 @@
+from kes import make_command
+from kes.buffers import current_buffer
+
+export open_external =
+  make_command 'open_external', 'Open file with the default application', ||
+    {path} = current_buffer()
+    os.command('open').args(path).spawn()

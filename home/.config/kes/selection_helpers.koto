@@ -1,4 +1,5 @@
 from kes import make_command
+from kes.buffers import current_buffer
 
 get_selection_ref = ||
   {path} = current_buffer()

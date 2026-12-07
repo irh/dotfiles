@@ -14,24 +14,24 @@ if [[ "$OSTYPE" == "darwin"* ]]; then
 fi
 
 if [[ "$OSTYPE" == "linux"* ]]; then
-  source _apt/install.sh
+  _apt/install.sh
 fi
 
-source _setup/stow.sh
+_setup/stow.sh
 
-source _setup/rust-setup.sh
+_setup/rust-setup.sh
 
-source _setup/node-setup.sh
-source _setup/uv-setup.sh
+_setup/node-setup.sh
+_setup/uv-setup.sh
 
 # julia _julia/packages.jl
-# source _setup/neovim-setup.sh
+# _setup/neovim-setup.sh
 
-source _setup/tmux-setup.sh
+_setup/tmux-setup.sh
 
 if [[ "$OSTYPE" == "darwin"* ]]; then
   stow Library
-  sudo source _setup/setup-mac-preferences.sh
+  _setup/setup-mac-preferences.sh || exit 1
 
   brew bundle --verbose --file _homebrew/Brewfile-casks
 fi
